@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Culture Activities & Stage</title>
+
+  <style>
+    /* ===== BASIC STYLES ===== */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fefaf6;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ff6f61, #ffcc70);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 2.2em;
+      letter-spacing: 2px;
+      font-weight: 700;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    /* ===== GALLERY SECTION ===== */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      text-align: center;
+      padding: 15px;
+      color: #ff6f61;
+    }
+
+    /* ===== STAGE SECTION ===== */
+    .stage {
+      background: #fff3e0;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .stage h2 {
+      color: #ff6f61;
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    .event {
+      background: white;
+      margin: 10px auto;
+      border-radius: 10px;
+      max-width: 600px;
+      text-align: left;
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      transition: all 0.3s;
+    }
+
+    .event-header {
+      padding: 15px;
+      background: #ffcc70;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 1.1em;
+    }
+
+    .event-details {
+      display: none;
+      padding: 15px;
+      background: #fffaf3;
+    }
+
+    footer {
+      background: #ff6f61;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+
+    /* ===== ANIMATIONS ===== */
+    .fade-in {
+      animation: fadeIn 1s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    🌸 Culture Activities & Stage 🎭
+  </header>
+
+  <!-- ===== GALLERY SECTION ===== -->
+  <section class="gallery fade-in">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1589782186115-3d65cf07e4d3?auto=format&fit=crop&w=800&q=60" alt="Dance">
+      <h3>Traditional Dance</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&w=800&q=60" alt="Music">
+      <h3>Folk Music</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=60" alt="Art">
+      <h3>Art & Crafts</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1603575448367-3e8d9b5b92d7?auto=format&fit=crop&w=800&q=60" alt="Drama">
+      <h3>Drama & Theater</h3>
+    </div>
+  </section>
+
+  <!-- ===== STAGE EVENTS SECTION ===== -->
+  <section class="stage">
+    <h2>🎤 Stage Performances Schedule</h2>
+
+    <div class="event">
+      <div class="event-header">Day 1 - Dance Festival</div>
+      <div class="event-details">
+        Experience vibrant performances from different cultures showcasing traditional dance forms.
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="event-header">Day 2 - Folk Music Night</div>
+      <div class="event-details">
+        Enjoy soulful folk music from around the world performed live by local artists.
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="event-header">Day 3 - Art & Drama Exhibition</div>
+      <div class="event-details">
+        Witness a blend of visual art and live drama that tells stories of heritage and identity.
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Culture Fest | Designed by Your Name
+  </footer>
+
+  <script>
+    // ===== JAVASCRIPT FOR COLLAPSIBLE EVENTS =====
+    const events = document.querySelectorAll('.event-header');
+    events.forEach(header => {
+      header.addEventListener('click', () => {
+        const details = header.nextElementSibling;
+        details.style.display = details.style.display === 'block' ? 'none' : 'block';
+      });
+    });
+  </script>
+
+</body>
+</html>
